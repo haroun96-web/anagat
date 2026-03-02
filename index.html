@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANAGAT | الجمعية الوطنية الجزائرية للجغرافيا والتهيئة الإقليمية ،التخطيط والاستشراف</title>
+
+    <!-- Google Fonts - Amiri and Cairo for professional Arabic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Cairo', 'Amiri', serif;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo-container">
+            <img src="images/logo.jpg" alt="ANAGAT Logo"
+                onerror="this.src='https://via.placeholder.com/50x50?text=ANAGAT'">
+            <span style="font-weight: 800; font-size: 1.5rem; color: var(--secondary);">ANAGAT</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" data-i18n="nav_home">الرئيسية</a></li>
+            <li><a href="#about" data-i18n="nav_about">عن الجمعية</a></li>
+            <li><a href="#members" data-i18n="nav_members">المكتب الوطني</a></li>
+            <li><a href="#offices" data-i18n="nav_offices">المكاتب الولائية</a></li>
+            <li><a href="#experts" data-i18n="nav_experts">الخبراء</a></li>
+            <li><a href="#activities" data-i18n="nav_activities">النشاطات</a></li>
+            <li><a href="#projects" data-i18n="nav_projects">المشاريع</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">اتصل بنا</a></li>
+        </ul>
+        <div class="lang-switch">
+            <button onclick="setLanguage('ar')" id="lang-ar">AR</button>
+            <button onclick="setLanguage('fr')" id="lang-fr">FR</button>
+            <button onclick="setLanguage('en')" id="lang-en">EN</button>
+        </div>
+    </nav>
+
+    <header id="home">
+        <h1 data-i18n="header_title">الجمعية الوطنية الجزائرية للجغرافيا والتهيئة الإقليمية، التخطيط والاستشراف</h1>
+        <p class="accreditation" data-i18n="header_accreditation">جمعية وطنية · اعتماد 026/2023 · وزارة الداخلية
+            والجماعات المحلية والنقل</p>
+        <p data-i18n="header_sub">المنصة الاستراتيجية الرسمية لتعريف الأعضاء، رصد النشاطات العلمية والمشاريع التنموية في
+            الجزائر</p>
+    </header>
+
+    <!-- قسم الإحصائيات العامة -->
+    <section class="stats-container">
+        <div class="stats">
+            <div class="stat-card">
+                <h2 id="total-members">0</h2>
+                <p data-i18n="stats_members">عضو</p>
+            </div>
+            <div class="stat-card">
+                <h2 id="total-offices">0</h2>
+                <p data-i18n="stats_offices">مكتب ولائي</p>
+            </div>
+            <div class="stat-card">
+                <h2 id="total-events">0</h2>
+                <p data-i18n="stats_events">نشاط علمي</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم عن الجمعية -->
+    <section id="about">
+        <h2 data-i18n="about_title">عن الجمعية</h2>
+        <div style="text-align: center; max-width: 900px; margin: 0 auto;">
+            <p style="font-size: 1.2rem; color: var(--text-gray);" data-i18n="about_text">تعتبر الجمعية الوطنية
+                الجزائرية للجغرافيا والتهيئة الإقليمية، التخطيط والاستشراف صرحاً علمياً يجمع نخبة من الخبراء والباحثين
+                في مجالات الجغرافيا، الاستشراف، والتهيئة العمرانية. نهدف إلى المساهمة الفعالة في التنمية الوطنية من خلال
+                الدراسات الميدانية ونظم المعلومات الجغرافية.</p>
+        </div>
+    </section>
+
+    <!-- قسم أعضاء المكتب -->
+    <section id="members" style="background-color: #f1f5f9;">
+        <h2 data-i18n="members_title">أعضاء المكتب الوطني</h2>
+        <div class="members-grid" id="members-grid">
+            <!-- بطاقات الأعضاء تُملأ ديناميكياً بواسطة JavaScript -->
+        </div>
+    </section>
+
+    <!-- قسم المكاتب الولائية -->
+    <section id="offices" style="background-color: #fff;">
+        <h2 data-i18n="offices_title">المكاتب الولائية</h2>
+        <div class="offices-grid" id="offices-grid">
+            <!-- بطاقات المكاتب تُملأ ديناميكياً بواسطة JavaScript -->
+        </div>
+    </section>
+
+    <!-- قسم الخبراء -->
+    <section id="experts">
+        <h2 data-i18n="experts_title">خبراء وباحثو الجمعية</h2>
+        <div class="members-grid" id="experts-grid">
+            <!-- بطاقات الخبراء تُملأ ديناميكياً بواسطة JavaScript -->
+        </div>
+    </section>
+
+    <!-- قسم حصيلة النشاطات -->
+    <section id="activities">
+        <h2 data-i18n="activities_title">حصيلة النشاطات العلمية</h2>
+        <div class="activities-grid">
+            <div class="activity-card">
+                <h3 data-i18n="act_study">الأيام الدراسية</h3>
+                <p id="days-study">0</p>
+            </div>
+            <div class="activity-card">
+                <h3 data-i18n="act_meetings">الملتقيات الوطنية</h3>
+                <p id="meetings">0</p>
+            </div>
+            <div class="activity-card">
+                <h3 data-i18n="act_seminars">الندوات العلمية</h3>
+                <p id="seminars">0</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأنشطة والمشاريع -->
+    <section id="projects" style="background-color: #f1f5f9;">
+        <h2 data-i18n="projects_title">الأنشطة الميدانية والمشاريع</h2>
+        <div class="projects-grid" id="projects-grid">
+            <!-- بطاقات المشاريع ديناميكياً بواسطة JavaScript -->
+        </div>
+    </section>
+
+    <!-- قسم اتصل بنا -->
+    <section id="contact">
+        <h2 data-i18n="contact_title">اتصل بنا</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <h4 data-i18n="contact_hq">المقر</h4>
+                        <p data-i18n="contact_hq_val">الجزائر العاصمة / سطيف</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div>
+                        <h4 data-i18n="contact_email">البريد الإلكتروني</h4>
+                        <p>anagatalgerie@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div>
+                        <h4 data-i18n="contact_phone">الهاتف</h4>
+                        <p>+213 (0) XX XX XX XX</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" data-i18n="form_name" placeholder="الاسم الكامل" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" data-i18n="form_email" placeholder="البريد الإلكتروني" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="subject" data-i18n="form_subject" placeholder="الموضوع" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" data-i18n="form_message" placeholder="رسالتك..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="submit-btn" id="submit-btn" data-i18n="form_submit">إرسال الرسالة</button>
+            </form>
+        </div>
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d212.26215441208666!2d5.391750080995283!3d36.18855924584753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12f33f0050f455e3%3A0xf8b3d71d6265972f!2sANAGAT%20ASSOCIATION!5e1!3m2!1sfr!2sdz!4v1772384942835!5m2!1sfr!2sdz"
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>ANAGAT</h3>
+                <img src="images/logo.jpg" alt="ANAGAT Logo">
+                <p data-i18n="footer_desc">الجمعية الوطنية الجزائرية للجغرافيا والتخطيط الإقليمي. ريادة في الاستشراف
+                    الجغرافي.</p>
+            </div>
+            <div class="footer-section">
+                <h3 data-i18n="footer_links">روابط سريعة</h3>
+                <ul>
+                    <li><a href="#home" data-i18n="nav_home">الرئيسية</a></li>
+                    <li><a href="#about" data-i18n="nav_about">عن الجمعية</a></li>
+                    <li><a href="#contact" data-i18n="nav_contact">اتصل بنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3 data-i18n="footer_contact">تواصل معنا</h3>
+                <p>Email: anagatalgerie@gmail.com</p>
+                <p>Tel: +213 (0) XX XX XX XX</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="header_accreditation">جمعية وطنية · اعتماد 026/2023 · وزارة الداخلية والجماعات المحلية والنقل
+            </p>
+            &copy; 2024 ANAGAT - <span data-i18n="footer_copy">جميع الحقوق محفوظة للجمعية الوطنية الجزائرية للجغرافيا
+                والتهيئة الإقليمية، التخطيط والاستشراف</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
